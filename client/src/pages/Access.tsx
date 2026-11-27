@@ -1,4 +1,4 @@
-import { MapPin, Phone, Clock, Mail } from 'lucide-react';
+import { MapPin, Phone, Clock } from 'lucide-react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { MapView } from '@/components/Map';
@@ -84,17 +84,6 @@ export default function Access() {
                       <h3 className="font-bold text-warm-brown mb-2">電話番号</h3>
                       <a href="tel:0889-52-2953" className="text-warm-accent hover:underline">
                         0889-52-2953
-                      </a>
-                    </div>
-                  </div>
-
-                  {/* Email */}
-                  <div className="flex gap-4">
-                    <Mail className="text-warm-accent flex-shrink-0 mt-1" size={24} />
-                    <div>
-                      <h3 className="font-bold text-warm-brown mb-2">メール</h3>
-                      <a href="mailto:" className="text-warm-accent hover:underline">
-                        メールでお問い合わせ
                       </a>
                     </div>
                   </div>

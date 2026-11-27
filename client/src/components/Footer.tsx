@@ -1,4 +1,4 @@
-import { MapPin, Phone, Mail } from 'lucide-react';
+import { MapPin, Phone } from 'lucide-react';
 
 export default function Footer() {
   return (
@@ -23,14 +23,8 @@ export default function Footer() {
               </div>
               <div className="flex items-center gap-2">
                 <Phone size={16} />
-                <a href="tel:" className="hover:underline">
-                  お電話でお問い合わせください
-                </a>
-              </div>
-              <div className="flex items-center gap-2">
-                <Mail size={16} />
-                <a href="mailto:" className="hover:underline">
-                  メールでお問い合わせ
+                <a href="tel:0889-52-2953" className="hover:underline">
+                  0889-52-2953
                 </a>
               </div>
             </div>
