@@ -40,8 +40,8 @@ interface MapViewProps {
 
 export function MapView({
   className,
-  initialCenter = { lat: 33.32998, lng: 133.22658 }, // 高知県中土佐町久礼
-  initialZoom = 14,
+  initialCenter = { lat: 33.32881, lng: 133.23044 }, // 西村甘泉堂 (Plus Code 86HJ+G5)
+  initialZoom = 17,
   onMapReady,
   googleMapsUrl,
 }: MapViewProps) {
@@ -69,6 +69,11 @@ export function MapView({
       zoomControl: true,
       streetViewControl: true,
       mapId: "DEMO_MAP_ID",
+    });
+    new window.google.maps.marker.AdvancedMarkerElement({
+      map: map.current,
+      position: initialCenter,
+      title: "西村甘泉堂",
     });
     onMapReady?.(map.current);
   });

@@ -142,34 +142,6 @@ export default function Access() {
           </div>
         </section>
 
-        {/* SNS Links */}
-        <section className="py-12 md:py-20 bg-white">
-          <div className="container text-center">
-            <h2 className="text-3xl font-bold mb-8 text-warm-brown">
-              SNSでもフォローしてください
-            </h2>
-
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a
-                href="https://www.instagram.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-6 py-3 bg-warm-accent text-white rounded-lg hover:opacity-90 transition-all duration-200 font-medium inline-flex items-center justify-center gap-2"
-              >
-                Instagram
-              </a>
-              <a
-                href={GOOGLE_MAPS_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-6 py-3 bg-warm-brown text-white rounded-lg hover:opacity-90 transition-all duration-200 font-medium inline-flex items-center justify-center gap-2"
-              >
-                Google Maps
-              </a>
-            </div>
-          </div>
-        </section>
-
         {/* Contact CTA */}
         <section className="py-12 md:py-20 bg-warm-beige">
           <div className="container text-center">

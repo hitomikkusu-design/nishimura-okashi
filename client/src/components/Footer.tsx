@@ -1,4 +1,4 @@
-import { Instagram, MapPin, Phone, Mail } from 'lucide-react';
+import { MapPin, Phone, Mail } from 'lucide-react';
 
 export default function Footer() {
   return (
@@ -36,21 +36,12 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Social Links */}
+          {/* Map Link */}
           <div>
-            <h3 className="text-lg font-bold mb-4 text-warm-cream">フォローする</h3>
+            <h3 className="text-lg font-bold mb-4 text-warm-cream">アクセス</h3>
             <div className="flex gap-4">
               <a
-                href="https://www.instagram.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="p-2 bg-warm-cream/20 rounded-full hover:bg-warm-cream/30 transition-colors"
-                aria-label="Instagram"
-              >
-                <Instagram size={20} />
-              </a>
-              <a
-                href="https://www.google.com/maps"
+                href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('西村甘泉堂 高知県高岡郡中土佐町久礼6528')}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-2 bg-warm-cream/20 rounded-full hover:bg-warm-cream/30 transition-colors"
