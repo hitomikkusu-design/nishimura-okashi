@@ -7,10 +7,13 @@ import {
   KoorimitsuIcon,
 } from '@/components/ProductIllustrations';
 
-const SUMMER_MONTHS = [6, 7, 8, 9];
+const SEASON_MONTHS: Record<string, number[]> = {
+  夏季限定: [6, 7, 8, 9],
+  冬季限定: [11, 12, 1, 2, 3],
+};
 
 export default function Products() {
-  const isSummerSeason = SUMMER_MONTHS.includes(new Date().getMonth() + 1);
+  const currentMonth = new Date().getMonth() + 1;
 
   const products = [
     {
@@ -105,6 +108,20 @@ export default function Products() {
       price: '¥130',
     },
     {
+      name: '東山あん餅',
+      category: '冬季限定',
+      description: '高知の冬の味「東山（ひがしやま）」を練り込んだ、あん入りのお餅です。',
+      image: './images/product-higashiyama-anmochi.jpg',
+      price: '¥140',
+    },
+    {
+      name: '東山のし餅',
+      category: '冬季限定',
+      description: '東山をたっぷり使った、1本もののし餅です。',
+      image: './images/product-higashiyama-noshimochi.jpg',
+      price: '¥800',
+    },
+    {
       name: 'かき氷',
       category: '夏季限定',
       description: '夏季限定のかき氷。ひんやり冷たく、暑い日にぴったりです。',
@@ -166,8 +183,8 @@ export default function Products() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {products.map((product, idx) => {
                 const Icon = 'icon' in product ? product.icon : undefined;
-                const isSummerLimited = product.category === '夏季限定';
-                const isLocked = isSummerLimited && !isSummerSeason;
+                const seasonMonths = SEASON_MONTHS[product.category];
+                const isLocked = seasonMonths !== undefined && !seasonMonths.includes(currentMonth);
                 return (
                 <div
                   key={idx}
@@ -196,9 +213,9 @@ export default function Products() {
                     <p className="text-gray-600 text-sm mb-4 leading-relaxed">
                       {product.description}
                     </p>
-                    {isSummerLimited && (
+                    {seasonMonths && (
                       <p className="text-red-600 text-xs font-bold mb-4">
-                        ※夏季限定商品です。{!isSummerSeason && '現在の季節は販売しておりません。'}
+                        ※{product.category}商品です。{isLocked && '現在の季節は販売しておりません。'}
                       </p>
                     )}
                     <div className="flex items-center justify-between">
