@@ -70,7 +70,7 @@ export default function Products() {
     {
       name: '中菓子',
       category: '高知の郷土菓子',
-      description: '高知県でも作っているお店がわずか3軒しかない、貴重な郷土菓子です。',
+      description: '高知県ならではの伝統菓子。今では高知県下で、当店を含め4軒しか作れる職人がいない貴重なお菓子です。',
       image: './images/product-chugashi.jpg',
       price: '¥250',
     },
