@@ -149,6 +149,14 @@ export default function Products() {
             <p className="text-center text-lg text-gray-700 max-w-2xl mx-auto">
               75年の歴史と想いが詰まった、おんちゃんの手づくりお菓子。
             </p>
+            <div className="mt-8 max-w-2xl mx-auto border border-red-600 rounded-lg px-6 py-4 text-center">
+              <p className="text-red-600 font-bold">価格改定のお知らせ</p>
+              <p className="text-red-600 text-sm mt-2 leading-relaxed">
+                物価高騰のため、2026年12月より各商品それぞれ20円値上げさせていただきます。
+                <br className="hidden md:block" />
+                何卒ご理解のほど、よろしくお願い申し上げます。
+              </p>
+            </div>
           </div>
         </section>
 
