@@ -53,6 +53,18 @@ export function BusshukanIcon(props: SVGProps<SVGSVGElement>) {
   );
 }
 
+export function NoshimochiIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <IconBase {...props}>
+      <path d="M18 42 L72 34 L84 46 L30 56 Z" />
+      <path d="M18 42 L18 58 L30 72 L30 56" />
+      <path d="M30 72 L84 62 L84 46" />
+      <path d="M38 36 L50 51" stroke="#F4A460" />
+      <path d="M54 34 L66 48" stroke="#F4A460" />
+    </IconBase>
+  );
+}
+
 export function KoorimitsuIcon(props: SVGProps<SVGSVGElement>) {
   return (
     <IconBase {...props}>

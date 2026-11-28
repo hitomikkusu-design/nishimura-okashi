@@ -5,6 +5,7 @@ import {
   TokorotenIcon,
   BusshukanIcon,
   KoorimitsuIcon,
+  NoshimochiIcon,
 } from '@/components/ProductIllustrations';
 
 const SEASON_MONTHS: Record<string, number[]> = {
@@ -119,6 +120,20 @@ export default function Products() {
       category: '冬季限定',
       description: '東山をたっぷり使った、1本もののし餅です。',
       image: './images/product-higashiyama-noshimochi.jpg',
+      price: '¥800',
+    },
+    {
+      name: 'あん餅（こしあん）',
+      category: '冬季限定',
+      description: 'なめらかなこしあんを包んだ、やわらかなお餅です。',
+      image: './images/product-anmochi.jpg',
+      price: '¥120',
+    },
+    {
+      name: '白のし餅',
+      category: '冬季限定',
+      description: 'つきたてをのばした、1本ものの白いのし餅です。',
+      icon: NoshimochiIcon,
       price: '¥800',
     },
     {
