@@ -15,6 +15,7 @@ const SEASON_MONTHS: Record<string, number[]> = {
 
 export default function Products() {
   const currentMonth = new Date().getMonth() + 1;
+  const isAfterPriceChange = new Date() >= new Date(2026, 11, 1);
 
   const products = [
     {
@@ -124,10 +125,10 @@ export default function Products() {
     },
     {
       name: 'あん餅（こしあん）',
-      category: '冬季限定',
+      category: 'こしあん入り',
       description: 'なめらかなこしあんを包んだ、やわらかなお餅です。',
       image: './images/product-anmochi.jpg',
-      price: '¥120',
+      price: isAfterPriceChange ? '¥140' : '¥120',
     },
     {
       name: '白のし餅',
